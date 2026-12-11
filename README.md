@@ -11,10 +11,6 @@ A Python backend project that imports retail sales data from CSV, validates and 
 - SQL aggregation reports for summary KPIs, revenue by category and top products
 - Pytest API tests
 
-## API screenshot
-
-![Retail Sales Analytics API Swagger overview](screenshots/api-overview.webp)
-
 ## Requirements
 
 - Python 3.10+
