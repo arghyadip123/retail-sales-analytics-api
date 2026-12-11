@@ -11,6 +11,32 @@ A Python backend project that imports retail sales data from CSV, validates and 
 - SQL aggregation reports for summary KPIs, revenue by category and top products
 - Pytest API tests
 
+## API Documentation
+
+The API is documented with Swagger UI. The screenshots below show the available endpoints and examples of how to use the main operations.
+
+### Swagger API overview
+
+![Swagger API overview](screenshots/swagger-api-overview.png)
+
+### Create a sale
+
+The `POST /sales` endpoint accepts a JSON request containing sale details.
+
+![Create sale request body](screenshots/create-sale-request-body.png)
+
+### Retrieve and filter sales
+
+The `GET /sales` endpoint supports pagination with `limit` and `offset`, along with optional `store` and `category` filters.
+
+![List sales query parameters](screenshots/list-sales-query-parameters.png)
+
+### Import sales from CSV
+
+The `POST /imports/sales-csv` endpoint accepts a CSV file using multipart form data.
+
+![CSV import upload endpoint](screenshots/csv-import-upload-endpoint.png)
+
 ## Requirements
 
 - Python 3.10+
