@@ -1,0 +1,7 @@
+external_id,sale_date,store,product,category,quantity,unit_price
+ORD-1001,2026-01-03,Garhbeta Store,Rice,Grocery,2,55.50
+ORD-1002,2026-01-03,Garhbeta Store,Milk,Dairy,3,28
+ORD-1003,2026-01-04,Midnapore Store,Soap,Personal Care,4,35
+ORD-1004,2026-01-05,Midnapore Store,Tea,Grocery,1,120
+ORD-1005,2026-01-06,Garhbeta Store,Biscuits,Snacks,5,10
+ORD-1006,2026-01-07,Midnapore Store,Rice,Grocery,1,55.50
