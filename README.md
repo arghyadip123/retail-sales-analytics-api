@@ -14,13 +14,13 @@ A Python backend project that imports retail sales data from CSV, validates and 
 ## API screenshots
 
 ### Swagger API overview
-![Swagger API overview](docs/screenshots/api-overview.webp)
+![Swagger API overview](screenshots/api-overview.webp)
 
 ### Add a sale
-![Add sale endpoint](docs/screenshots/add-sale.webp)
+![Add sale endpoint](screenshots/add-sale.webp)
 
 ### CSV upload endpoint
-![CSV upload endpoint](docs/screenshots/csv-upload.webp)
+![CSV upload endpoint](screenshots/csv-upload.webp)
 
 ## Requirements
 
@@ -91,7 +91,7 @@ retail_analytics_pipeline/
 │       ├── importer.py
 │       └── sales.py
 ├── data/sample_sales.csv
-├── docs/screenshots/
+├── screenshots/
 ├── tests/test_api.py
 ├── requirements.txt
 └── README.md
