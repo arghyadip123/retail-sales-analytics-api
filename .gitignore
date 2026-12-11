@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+.env
+retail_analytics.db
+uploads/
+logs/
